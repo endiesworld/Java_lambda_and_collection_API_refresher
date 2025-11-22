@@ -1,3 +1,5 @@
+package lambda;
+
 import java.util.LinkedList;
 import java.util.List;
 
@@ -15,7 +17,7 @@ public class TodoAppRunner {
         // 1) Pre-Java-8 style: Anonymous class
         // -------------------------------
 //        System.out.println("=== Using anonymous class (no lambda) ===");
-//        todo_app_object.processTasks(new TaskAction() {
+//        todo_app_object.processTasks(new lambda.TaskAction() {
 //            @Override
 //            public void perform(String taskName) {
 //                System.out.println("TASK (UPPERCASE): " + taskName.toUpperCase());

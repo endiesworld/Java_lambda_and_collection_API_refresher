@@ -1,3 +1,4 @@
+package lambda;
 
 @FunctionalInterface
 public interface TaskAction {
